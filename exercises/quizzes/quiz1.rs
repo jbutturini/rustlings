@@ -13,7 +13,16 @@
 // fn calculate_price_of_apples(???) -> ??? { ??? }
 
 fn main() {
-    // You can optionally experiment here.
+
+}
+
+fn calculate_price_of_apples(quantity: i32) -> i32 {
+    let bulk_threshold = 40;
+    let mut price_per_apple = 2;
+    if quantity > bulk_threshold {
+        price_per_apple = 1;
+    }
+    return quantity * price_per_apple;
 }
 
 // Don't change the tests!
